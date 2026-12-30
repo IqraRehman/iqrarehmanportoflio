@@ -56,6 +56,8 @@
 
 - [What is n8n? Five automations for a small business](https://iqrarehman.dev/blog/what-is-n8n-automations-for-small-business): n8n connects your forms, email, spreadsheets and AI tools so routine work runs by itself. Five practical workflows to start with, and what to watch out for.
 - [Prompt engineering for website content: five prompts that work](https://iqrarehman.dev/blog/prompt-engineering-for-website-content): How to write prompts that produce useful website text, with five examples to copy for service pages, product descriptions, FAQs, page titles and editing.
+- [How to hire a web developer in Pakistan: a practical checklist](https://iqrarehman.dev/blog/how-to-hire-a-web-developer-in-pakistan): What to check before hiring a freelance web developer in Pakistan, from live work and communication to ownership, payment stages and support after launch.
+- [How to get your business found in ChatGPT, Claude and Gemini](https://iqrarehman.dev/blog/how-to-get-found-in-chatgpt-claude-and-gemini): How AI assistants find websites, which crawlers to allow, and the practical steps that make a small business easier to find, understand and recommend.
 - [How AI helps build a website, and where it still needs a person](https://iqrarehman.dev/blog/how-ai-helps-build-a-website): What AI tools do well when building a website, what they get wrong, and how to use them to save time without ending up with a site like everyone else's.
 - [Does your website need an AI chatbot?](https://iqrarehman.dev/blog/does-your-website-need-an-ai-chatbot): When an AI chatbot helps a business website, when a good FAQ page is enough, and what a chatbot needs before it can give customers correct answers.
 - [WordPress, Shopify or Webflow: which one should you choose?](https://iqrarehman.dev/blog/wordpress-shopify-or-webflow): A plain comparison of WordPress, Shopify and Webflow by cost, editing, selling and upkeep, with a simple way to decide which suits your business.
@@ -64,6 +66,14 @@
 - [How to design a Shopify perfume store that sells scent online](https://iqrarehman.dev/blog/how-to-design-a-shopify-perfume-store): Customers can't smell a perfume online. How to use notes, photos, sizes and collections on a Shopify store so shoppers feel confident enough to buy.
 
 ## Common questions
+
+### Who is Iqra Rehman?
+
+Iqra Rehman is a freelance web and AI developer in Islamabad, Pakistan, building websites professionally since 2023. Services include WordPress, Shopify and Webflow websites, AI chatbots and n8n automation, for businesses and agencies worldwide.
+
+### Which countries do you work with?
+
+Clients and teams so far are in Pakistan, Dubai, the UK, Germany, the US, Canada and Australia. All work is done remotely from Islamabad.
 
 ### How do you use AI when building websites?
 

@@ -120,6 +120,7 @@ table{font-size:15px;min-width:640px}th,td{padding:13px 16px}.head p,.copy1 p{fo
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.sub,.menu nav,.top .in:before{background:#14265a}}
 @media(prefers-reduced-transparency:reduce){.sub,.menu nav,.top .in:before{background:#14265a}.pick,.hero .nums{background:#182a5c}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*:not(.m),*:before,*:after{transition:none!important;animation:none!important}}
+.tools.glance{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.glance a{overflow-wrap:anywhere}
 
 /* service pictures: one 7 second loop each (made by visuals.py) */
 .m{transform-box:fill-box;transform-origin:50% 50%}.vis:not(.play) .m{animation:none!important}.play .m{animation-duration:7s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.3,.7,.3,1);animation-delay:var(--wait,.4s)}
