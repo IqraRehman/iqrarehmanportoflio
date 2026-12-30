@@ -1,46 +1,124 @@
 # Iqra Rehman
 
-> Senior WordPress, Shopify and Webflow developer based in Islamabad, Pakistan. 3+ years of experience and 50+ websites delivered for clients in Pakistan, Dubai (UAE), the United Kingdom, Germany and the United States. Available for freelance and remote work.
+> Web and AI developer in Islamabad, Pakistan. Builds websites (WordPress, Shopify, Webflow), AI chatbots for websites and n8n automation. Building websites since 2023. 50+ websites delivered for clients in Pakistan, Dubai, the UK, Germany, the US, Canada and Australia. Available for freelance and remote work.
+
+## Key pages
+
+- [About](https://iqrarehman.dev/about): background, experience and tools
+- [Portfolio](https://iqrarehman.dev/work): all projects
+- [Timeline planner](https://iqrarehman.dev/plan): estimate a delivery time
+- [FAQ](https://iqrarehman.dev/faq): timelines, platforms, support
+- [Contact](https://iqrarehman.dev/contact): request a quote
 
 ## Services
 
-- WordPress development: Elementor Pro, Divi, WPBakery, custom themes with ACF
-- Shopify and WooCommerce online stores
-- Webflow websites with CMS
-- Figma to code (pixel-accurate, responsive)
-- Website speed optimization and Core Web Vitals (typical PageSpeed score 90+)
-- Technical SEO: schema markup, site structure, sitemaps, crawlability
-- Custom WordPress plugin development and API integrations
-- Website maintenance and support
-- Website migration (host, domain or platform)
-- Domain, hosting, DNS, SSL and business email setup
+- [AI chatbots for websites](https://iqrarehman.dev/services/ai-chatbots): AI assistants that answer customers from your own information and pass the rest to you.
+- [AI automation with n8n](https://iqrarehman.dev/services/ai-automation): n8n workflows that connect your forms, email, spreadsheets and AI tools.
+- [AI-assisted websites and prompts](https://iqrarehman.dev/services/ai-websites): Websites built faster with AI tools and careful prompts, then checked by a person.
+- [WordPress websites](https://iqrarehman.dev/services/wordpress): Business websites your team can edit, built with Elementor Pro, Divi, WPBakery or ACF.
+- [Shopify and WooCommerce stores](https://iqrarehman.dev/services/shopify): Online stores set up with your products, collections and payments.
+- [Webflow sites](https://iqrarehman.dev/services/webflow): Webflow websites with a CMS your team can update.
+- [Figma to code](https://iqrarehman.dev/services/figma-to-code): Your design, built pixel-accurately in WordPress, Shopify, Webflow or custom code.
+- [Speed and technical SEO](https://iqrarehman.dev/services/speed-and-seo): Faster pages, better Core Web Vitals and a site Google can read.
+- [Maintenance and migrations](https://iqrarehman.dev/services/care-and-migration): Updates, backups, security checks, fixes and platform migrations.
 
 ## Typical timelines
 
 - Landing page: 1 day
-- Standard business website: 3 to 5 days
-- Online store: 5 to 8 days
 - Speed fix: 1 to 2 days
+- Business website: 3 to 5 days
+- Online store: 5 to 8 days
 
 ## Experience
 
-- Web Developer, Xray Lab (Germany, remote), Jul 2025 to present
-- Web Developer, Vorza360 (San Francisco, remote), 2024 to present
-- Senior WordPress Developer, Pk.page (Islamabad, remote), May 2024 to Dec 2025
-- WordPress Website Manager, Techspurt (Wyoming, remote), May 2023 to Sep 2025
-- Senior WordPress Developer, Digital Genei (UK, remote), May 2023 to May 2024
-- Website Developer, That Nerd Studio (Dubai, remote), Jan 2023 to Apr 2023
+- Web Developer, xis (Germany), Jul 2025 to now
+- Website Developer, Techspurt (Wyoming), May 2023 to now
+- Web Developer, vorza360 (San Francisco), 2024 to Aug 2026
+- Senior WordPress Developer, Digital Genei (UK), May 2023 to May 2024
+- Website Developer, That Nerd Studio (Dubai), Jan to Apr 2023
+
+## Projects
+
+- [NutriKrunch](https://iqrarehman.dev/work/nutrikrunch): Shopify store. Online store for an Islamabad wellness brand selling shakes and dried fruit.
+- [AccountKing](https://iqrarehman.dev/work/accountking): WordPress website. Website for a bookkeeping firm, with services and consultation booking.
+- [Attic Fanatics](https://iqrarehman.dev/work/attic-fanatics): WordPress website. Lead-focused site for an attic insulation and wildlife removal company.
+- [TravelSpurt](https://iqrarehman.dev/work/travelspurt): AI CMS platform. AI CMS platform that runs bookings, documents and payments for tour operators.
+- [Techspurt](https://iqrarehman.dev/work/techspurt): Webflow website. Agency website for a US digital studio.
+- [Bridges for Families](https://iqrarehman.dev/work/bridges-for-families): WordPress website. Website for a family-support nonprofit in the US and Canada.
+- [Henchfolks](https://iqrarehman.dev/work/henchfolks): Shopify store. Online store for an Australian activewear brand.
+- [Speedy Credentialing](https://iqrarehman.dev/work/speedy-credentialing): WordPress website. Website redesign for a US medical credentialing company.
+- [Evening Cove](https://iqrarehman.dev/work/evening-cove): WordPress website. WordPress website for a Canadian construction company, built from Adobe XD designs.
+- [FAS Fragrances](https://iqrarehman.dev/work/fas-fragrances): Online store. Online perfume store with collections for men and women.
+- [Virk Mail](https://iqrarehman.dev/work/virk-mail): WordPress website. Website for an email and SMS marketing agency.
+- [Sun Care Dubai](https://iqrarehman.dev/work/sun-care-dubai): WordPress website. Website for a car window tinting company in Dubai.
+
+## Blog
+
+- [What is n8n? Five automations for a small business](https://iqrarehman.dev/blog/what-is-n8n-automations-for-small-business): n8n connects your forms, email, spreadsheets and AI tools so routine work runs by itself. Five practical workflows to start with, and what to watch out for.
+- [Prompt engineering for website content: five prompts that work](https://iqrarehman.dev/blog/prompt-engineering-for-website-content): How to write prompts that produce useful website text, with five examples to copy for service pages, product descriptions, FAQs, page titles and editing.
+- [How AI helps build a website, and where it still needs a person](https://iqrarehman.dev/blog/how-ai-helps-build-a-website): What AI tools do well when building a website, what they get wrong, and how to use them to save time without ending up with a site like everyone else's.
+- [Does your website need an AI chatbot?](https://iqrarehman.dev/blog/does-your-website-need-an-ai-chatbot): When an AI chatbot helps a business website, when a good FAQ page is enough, and what a chatbot needs before it can give customers correct answers.
+- [WordPress, Shopify or Webflow: which one should you choose?](https://iqrarehman.dev/blog/wordpress-shopify-or-webflow): A plain comparison of WordPress, Shopify and Webflow by cost, editing, selling and upkeep, with a simple way to decide which suits your business.
+- [Why is my WordPress site slow? Seven things to check first](https://iqrarehman.dev/blog/why-is-my-wordpress-site-slow): Seven common reasons a WordPress site loads slowly, in the order worth checking them, and what to do about each one before you pay for a rebuild.
+- [What to prepare before you hire a web developer](https://iqrarehman.dev/blog/what-to-prepare-before-hiring-a-web-developer): A checklist of the content, access and decisions to have ready before your website project starts, so the quote is accurate and the build stays on time.
+- [How to design a Shopify perfume store that sells scent online](https://iqrarehman.dev/blog/how-to-design-a-shopify-perfume-store): Customers can't smell a perfume online. How to use notes, photos, sizes and collections on a Shopify store so shoppers feel confident enough to buy.
+
+## Common questions
+
+### How do you use AI when building websites?
+
+For first drafts, code and repeated work such as product descriptions. I plan the site, correct the facts, edit the text and test every page myself.
+
+### Can you add an AI chatbot to my website?
+
+Yes. It answers from your own information, such as services, prices and policies, and passes the conversation to you when it isn’t sure.
+
+### What can you automate with n8n?
+
+Routine steps between your tools: saving enquiries, sorting emails, drafting replies, reminders and stock alerts. You approve anything that reaches a customer.
+
+### Are there running costs for AI features?
+
+Usually, yes. AI providers charge for use, and n8n is either hosted for a fee or installed on your own server. You see the expected costs in the quote before work starts.
+
+### Which platforms do you build on?
+
+WordPress (Elementor Pro, Divi, WPBakery, ACF), Shopify, WooCommerce and Webflow. I also hand-code with HTML, CSS and JavaScript when a builder isn’t the right fit.
+
+### Can you turn my Figma design into a website?
+
+Yes. I build Figma designs pixel-accurately in WordPress, Shopify, Webflow or custom code, responsive on every screen size.
+
+### Will my website be fast and SEO-ready?
+
+Yes. Every site is built for Core Web Vitals and aims for 90+ PageSpeed scores, with clean structure, schema markup, a sitemap and proper indexing set up before launch.
+
+### How long does a website take?
+
+A landing page can be ready in 1 day. A standard business website usually takes 3 to 5 days, and an online store 5 to 8 days, depending on the number of pages and how ready the content is.
+
+### Do you work with international clients?
+
+Yes. I have worked remotely with clients and teams in Pakistan, Dubai, the UK, Germany and the US, and adjust meeting times to your time zone.
+
+### How do we get started?
+
+Send me an email with what you need and any reference sites. I reply within a day with questions, a timeline and a quote.
+
+### Do you offer maintenance after launch?
+
+Yes. I offer ongoing maintenance covering updates, backups, security checks, uptime monitoring and content changes.
+
+### Can you look after a site somebody else built?
+
+Yes. Fixes, speed work, migrations and monthly maintenance don’t have to be on a site I made.
+
+### Can you move my site to another host or platform?
+
+Yes. I move sites between hosts, domains and platforms, and can set up DNS, SSL and business email along the way.
 
 ## Contact
 
-- Website: https://iqrarehman.dev/
-- WhatsApp / phone: +92 311 0410446
-
-
-## Selected work
-
-- NutriKrunch (Shopify): https://nutrikrunch.com/ — online store for an Islamabad wellness brand (shakes, detox drinks, dried fruit)
-- Techspurt (Webflow): https://techspurt.net/ — agency website for a US digital studio
-- AccountKing (WordPress): https://accountking.com/ — website for a bookkeeping firm
-- Bridges for Families (WordPress) — website for a family-support nonprofit in New Jersey, Brooklyn and Toronto
-- Attic Fanatics (WordPress) — lead-generation website for an attic insulation and wildlife removal company
+- Email: iqrarehman025@gmail.com
+- LinkedIn: https://www.linkedin.com/in/iqra-rehman-68864b17a/
+- Instagram: https://www.instagram.com/iqrarehman025/
