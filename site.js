@@ -1,3 +1,12 @@
+// Google Tag Manager: one place for every page.
+if (/(^|\.)iqrarehman\.dev$/.test(location.hostname)) {
+  window.dataLayer = window.dataLayer || [];
+  dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NMMQCF3M';
+  document.head.append(s);
+}
+
 {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const mail = (s, t) => 'mailto:iqrarehman025@gmail.com?subject=' + encodeURIComponent(s) + '&body=' + encodeURIComponent(t.replace(/\n/g, '\r\n'));
